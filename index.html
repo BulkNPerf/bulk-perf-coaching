@@ -3247,7 +3247,7 @@ window.bpApplyThemeColor=(hex,persist)=>{
     setDoc(doc(db,'profiles',currentClientUid),{themeColor:c,updatedAt:serverTimestamp()},{merge:true}).catch(()=>{});
   }
 };
-window.bpSetThemeColor=(hex)=>{window.bpApplyThemeColor(hex,true);if(typeof showToast==='function')showToast('Thème mis à jour');};if(typeof showToast==='function')showToast('Thème mis à jour');};
+window.bpSetThemeColor=(hex)=>{window.bpApplyThemeColor(hex,true);if(typeof showToast==='function')showToast('Thème mis à jour');};
 
 window.BP_EBOOK_URL=null;
 window.BP_EBOOK_NAME=null;
